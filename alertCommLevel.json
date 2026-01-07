@@ -1,0 +1,134 @@
+[
+    {
+        "ip": "157.240.212.60",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "35.186.224.24",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "20.190.147.12",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "35.186.224.33",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "13.107.246.42",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "52.123.137.12",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "52.123.200.57",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "155.133.246.52",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "52.155.91.177",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "192.168.1.1",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "52.112.122.46",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "34.120.195.249",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "52.168.117.169",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "20.42.65.84",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "239.255.255.250",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "4.207.247.138",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "212.113.165.162",
+        "severity": "low"
+    },
+    {
+        "ip": "140.82.113.26",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "74.178.130.41",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "52.182.141.63",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "64.233.166.188",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "172.217.17.10",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "212.113.165.178",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "72.144.122.179",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "104.18.22.222",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "192.168.1.34",
+        "severity": "high"
+    },
+    {
+        "ip": "216.58.215.138",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "52.98.235.2",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "224.0.0.251",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "35.186.224.26",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "51.11.192.48",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "192.168.1.255",
+        "severity": "medium-high"
+    },
+    {
+        "ip": "224.0.0.22",
+        "severity": "medium-high"
+    }
+]

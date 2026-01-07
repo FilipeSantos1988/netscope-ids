@@ -1,0 +1,12 @@
+[
+    {
+        "type": "ip_spoofing",
+        "description": "O MAC do gateway apareceu associado a varios IPs",
+        "ipGateway": [
+            "192.168.1.1",
+            "192.168.1.1"
+        ],
+        "macs": "a4:22:49:a6:d0:34",
+        "severity": "high"
+    }
+]
